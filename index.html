@@ -1,0 +1,181 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>QualiTech Customer Login</title>
+    <link rel="stylesheet" href="style.css"> 
+    <link href="#" rel="stylesheet">
+<style>
+    * {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Montserrat', sans-serif;
+}
+
+body {
+    min-height: 100vh;
+    background: linear-gradient(135deg, #aad2fa, #4facfe);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.login-page-wrapper {
+    width: 100%;
+    padding: 20px;
+}
+
+.login-card {
+    max-width: 420px;
+    margin: auto;
+    background: #ffffff;
+    border-radius: 12px;
+    padding: 35px 30px;
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.15);
+}
+
+.login-header {
+    text-align: center;
+    margin-bottom: 30px;
+}
+
+.logo-link {
+    text-decoration: none;
+}
+
+.logo-login {
+    color: #1e90ff;
+    font-weight: 700;
+    margin-bottom: 10px;
+}
+
+.login-header h2 {
+    font-size: 1.2rem;
+    font-weight: 600;
+    color: #333;
+}
+
+.login-form .input-group {
+    margin-bottom: 20px;
+}
+
+.input-group label {
+    display: block;
+    font-size: 0.9rem;
+    font-weight: 600;
+    color: #555;
+    margin-bottom: 6px;
+}
+
+.input-group input {
+    width: 100%;
+    padding: 12px 14px;
+    border-radius: 8px;
+    border: 1px solid #ccc;
+    font-size: 0.95rem;
+    transition: border 0.3s, box-shadow 0.3s;
+}
+
+.input-group input:focus {
+    outline: none;
+    border-color: #1e90ff;
+    box-shadow: 0 0 0 3px rgba(30, 144, 255, 0.15);
+}
+
+.options-row {
+    text-align: right;
+    margin-bottom: 25px;
+}
+
+.forgot-link {
+    font-size: 0.85rem;
+    color: #1e90ff;
+    text-decoration: none;
+}
+
+.forgot-link:hover {
+    text-decoration: underline;
+}
+
+.login-btn {
+    display: block;
+    width: 100%;
+    padding: 14px;
+    text-align: center;
+    background: #1e90ff;
+    color: #ffffff;
+    font-weight: 600;
+    border-radius: 8px;
+    text-decoration: none;
+    transition: background 0.3s, transform 0.1s;
+}
+
+.login-btn:hover {
+    background: #73acda;
+}
+
+.login-btn:active {
+    transform: scale(0.98);
+}
+
+.signup-footer {
+    margin-top: 25px;
+    text-align: center;
+    font-size: 0.9rem;
+    color: #555;
+}
+
+.signup-link {
+    color: #0075ea;
+    font-weight: 600;
+    text-decoration: none;
+}
+
+.signup-link:hover {
+    text-decoration: underline;
+}
+
+
+</style>
+
+</head>
+<body>
+    <div class="login-page-wrapper">
+        <div class="login-card">
+            <div class="login-header">
+                <a href="#" class="logo-link">
+                    <h1 class="logo-login">💧 QualiTech</h1>
+                </a>
+                <h2>Customer Portal Access</h2>
+            </div>
+
+            <form class="login-form">
+                <div class="input-group">
+                    <label for="email">Email Address</label>
+                    <input type="email" id="email" name="email" required>
+                </div>
+
+                <div class="input-group">
+                    <label for="password">Password</label>
+                    <input type="password" id="password" name="password" required>
+                </div>
+                
+                <div class="options-row">
+                    <a href="#" class="forgot-link">Forgot Password?</a>
+                </div>
+
+                <button type="submit" class="login-btn">Sign in</button>
+
+            </form>
+
+            <div class="signup-footer">
+                <p>New customer? <a href="#" class="signup-link">Create a QualiTech Account</a></p>
+            </div>
+        </div>
+    </div>
+    <script src="script.js"></script>
+    
+</body>
+</html>

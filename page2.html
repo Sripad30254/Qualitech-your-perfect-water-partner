@@ -1,0 +1,504 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>QualiTech – Your perfect water partner</title>
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+
+<style>
+:root{
+    --main:#1e88e5;
+    --dark:#0d47a1;
+    --bg:#f4f9ff;
+}
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:'Poppins',sans-serif;
+}
+
+html{
+    scroll-behavior:smooth;
+}
+
+body{
+    background:var(--bg);
+    color:#333;
+}
+
+/* ---------------- NAV ---------------- */
+
+nav{
+    position:sticky;
+    top: 0px;
+    background:white;
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    padding:12px 40px;
+    box-shadow:0 8px 20px rgba(0,0,0,.08);
+    z-index:100;
+}
+
+nav h2{
+    color:var(--main);
+}
+
+nav a{
+    margin-left:20px;
+    text-decoration:none;
+    color:#333;
+    font-weight:600;
+}
+
+/* ---------------- HERO ---------------- */
+
+header{
+    background:linear-gradient(135deg,#1e88e5,#42a5f5);
+    color:white;
+    padding:100px 20px;
+}
+
+.hero{
+    max-width:1100px;
+    margin:auto;
+    display:grid;
+    grid-template-columns:1fr 1fr;
+    gap:40px;
+    align-items:center;
+}
+
+.hero h1{
+    font-size:44px;
+    margin-bottom:15px;
+}
+
+.hero p{
+    opacity:.95;
+    line-height:1.7;
+}
+
+.hero button{
+    margin-top:20px;
+    padding:14px 28px;
+    border:none;
+    border-radius:30px;
+    background:white;
+    color:var(--main);
+    font-weight:600;
+    cursor:pointer;
+}
+
+.hero img{
+    width:100%;
+    border-radius:20px;
+    box-shadow:0 20px 40px rgba(0,0,0,.2);
+}
+
+/* ---------------- COMMON ---------------- */
+
+section{
+    padding:90px 20px;
+}
+
+.container{
+    max-width:1100px;
+    margin:auto;
+}
+
+.title{
+    text-align:center;
+    font-size:32px;
+    color:var(--main);
+    margin-bottom:50px;
+}
+
+/* ---------------- ABOUT ---------------- */
+
+.about-grid{
+    display:grid;
+    grid-template-columns:1fr 1fr;
+    gap:40px;
+    align-items:center;
+}
+
+.about-grid img{
+    width:100%;
+    border-radius:20px;
+}
+
+.about-grid p{
+    line-height:1.8;
+}
+
+/* ---------------- STATS ---------------- */
+
+.stats{
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(200px,1fr));
+    gap:25px;
+    text-align:center;
+}
+
+.stat-box{
+    background:white;
+    padding:30px 20px;
+    border-radius:18px;
+    box-shadow:0 12px 25px rgba(0,0,0,.08);
+}
+
+.stat-box h3{
+    font-size:36px;
+    color:var(--main);
+}
+
+/* ---------------- PRODUCTS ---------------- */
+
+.products{
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(260px,1fr));
+    gap:25px;
+}
+
+.product{
+    background:white;
+    border-radius:20px;
+    padding:20px;
+    box-shadow:0 12px 25px rgba(0,0,0,.08);
+    transition:.3s;
+}
+
+.product:hover{
+    transform:translateY(-8px);
+}
+
+.product img{
+    width:100%;
+    border-radius:15px;
+}
+
+.product h4{
+    color:var(--main);
+    margin:12px 0 5px;
+}
+
+/* ---------------- FEATURES ---------------- */
+
+.features{
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(230px,1fr));
+    gap:25px;
+}
+
+.feature{
+    background:white;
+    padding:25px;
+    border-radius:18px;
+    box-shadow:0 12px 25px rgba(0,0,0,.08);
+    text-align:center;
+}
+
+.feature h4{
+    color:var(--main);
+    margin-bottom:8px;
+}
+
+/* ---------------- TESTIMONIAL ---------------- */
+
+.testimonial-box{
+    background:white;
+    max-width:700px;
+    margin:auto;
+    padding:40px;
+    border-radius:20px;
+    text-align:center;
+    box-shadow:0 15px 30px rgba(0,0,0,.1);
+}
+
+.testimonial-box p{
+    font-style:italic;
+    margin-bottom:15px;
+}
+
+.dots{
+    margin-top:15px;
+}
+
+.dot{
+    height:10px;
+    width:10px;
+    background:#ccc;
+    display:inline-block;
+    border-radius:50%;
+    margin:0 4px;
+}
+
+.dot.active{
+    background:var(--main);
+}
+
+/* ---------------- CONTACT ---------------- */
+
+.contact-box{
+    max-width:500px;
+    margin:auto;
+    background:white;
+    padding:35px;
+    border-radius:20px;
+    box-shadow:0 15px 30px rgba(0,0,0,.1);
+}
+
+.contact-box input,
+.contact-box textarea{
+    width:100%;
+    padding:12px;
+    margin-bottom:15px;
+    border-radius:8px;
+    border:1px solid #ccc;
+}
+
+.contact-box button{
+    width:100%;
+    padding:14px;
+    background:var(--main);
+    color:white;
+    border:none;
+    border-radius:10px;
+    font-size:16px;
+    cursor:pointer;
+}
+
+/* ---------------- FOOTER ---------------- */
+
+footer{
+    background:var(--dark);
+    color:white;
+    text-align:center;
+    padding:18px;
+}
+
+/* ---------------- RESPONSIVE ---------------- */
+
+@media(max-width:800px){
+    .hero,
+    .about-grid{
+        grid-template-columns:1fr;
+    }
+}
+</style>
+</head>
+<body>
+
+<nav>
+    <h2>💧 QualiTech </h2> <br>
+    <h6> your perfect water partner </h6>
+    <div>
+        <a href="#about">About</a>
+        <a href="#products">Products</a>
+        <a href="#features">Why Us</a>
+        <a href="#contact">Contact</a>
+    </div>
+</nav>
+
+<header>
+<div class="hero">
+    <div>
+        <h1>Smart Water Purification for a Healthier Tomorrow</h1>
+        <p>
+            QualiTech delivers advanced, affordable and smart water purification
+            systems for homes, offices and industries.
+        </p>
+        <button onclick="document.getElementById('contact').scrollIntoView()">book now</button>
+    </div>
+    <img src="https://images.pexels.com/photos/416528/pexels-photo-416528.jpeg">
+</div>
+</header>
+
+<!-- ABOUT -->
+<section id="about">
+<div class="container">
+<h2 class="title">About QualiTech</h2>
+
+<div class="about-grid">
+    <div>
+        <p>
+            QualiTech designs next-generation water purification systems using
+            RO, UV and carbon filtration technologies.
+            Our goal is to provide safe drinking water with minimal maintenance
+            and maximum performance.
+        </p>
+        <p>
+            We serve thousands of homes and businesses with reliable support
+            and certified quality products.
+        </p>
+    </div>
+
+    <img src="https://images.pexels.com/photos/373514/pexels-photo-373514.jpeg">
+</div>
+</div>
+</section>
+
+<!-- STATS -->
+<section>
+<div class="container">
+<div class="stats">
+    <div class="stat-box">
+        <h3 class="counter" data-target="15000">0</h3>
+        <p>Happy Customers</p>
+    </div>
+    <div class="stat-box">
+        <h3 class="counter" data-target="120">0</h3>
+        <p>Service Cities</p>
+    </div>
+    <div class="stat-box">
+        <h3 class="counter" data-target="25">0</h3>
+        <p>Certified Products</p>
+    </div>
+    <div class="stat-box">
+        <h3 class="counter" data-target="10">0</h3>
+        <p>Years Experience</p>
+    </div>
+</div>
+</div>
+</section>
+
+<!-- PRODUCTS -->
+<section id="products">
+<div class="container">
+<h2 class="title">Our Products</h2>
+
+<div class="products">
+    <div class="product">
+        <img src="https://images.pexels.com/photos/373514/pexels-photo-373514.jpeg">
+        <h4>RO Smart Purifier</h4>
+        <p>High-capacity reverse osmosis system with smart monitoring.</p>
+    </div>
+    <div class="product">
+        <img src="https://images.pexels.com/photos/690376/pexels-photo-690376.jpeg">
+        <h4>UV Disinfection System</h4>
+        <p>Advanced UV technology for complete microbial protection.</p>
+    </div>
+    <div class="product">
+        <img src="https://images.pexels.com/photos/373771/pexels-photo-373771.jpeg">
+        <h4>Carbon Filter Unit</h4>
+        <p>Improves taste and removes harmful chemicals effectively.</p>
+    </div>
+</div>
+</div>
+</section>
+
+<!-- FEATURES -->
+<section id="features">
+<div class="container">
+<h2 class="title">Why Choose Us</h2>
+
+<div class="features">
+    <div class="feature">
+        <h4>Certified Safety</h4>
+        <p>Tested and approved purification systems.</p>
+    </div>
+    <div class="feature">
+        <h4>Smart Monitoring</h4>
+        <p>Real-time filter and quality tracking.</p>
+    </div>
+    <div class="feature">
+        <h4>Fast Installation</h4>
+        <p>Professional installation within 24 hours.</p>
+    </div>
+    <div class="feature">
+        <h4>Reliable Support</h4>
+        <p>Dedicated service engineers near you.</p>
+    </div>
+</div>
+</div>
+</section>
+
+<!-- TESTIMONIAL -->
+<section>
+<div class="container">
+<h2 class="title">What Our Customers Say</h2>
+
+<div class="testimonial-box">
+    <p id="reviewText"></p>
+    <strong id="reviewName"></strong>
+
+    <div class="dots">
+        <span class="dot active"></span>
+        <span class="dot"></span>
+        <span class="dot"></span>
+    </div>
+</div>
+</div>
+</section>
+
+<!-- CONTACT -->
+<section id="contact">
+<div class="container">
+<h2 class="title">Contact Us</h2>
+
+<div class="contact-box">
+    <input type="text" placeholder="Your Name">
+    <input type="email" placeholder="Your Email">
+    <textarea rows="4" placeholder="Message"></textarea>
+    <button>Send Message</button>
+</div>
+</div>
+</section>
+
+<footer>
+© 2026 QualiTech Water Purifier Company
+</footer>
+
+<script>
+/* COUNTERS */
+const counters=document.querySelectorAll('.counter');
+
+counters.forEach(counter=>{
+    const update=()=>{
+        const target=+counter.dataset.target;
+        const current=+counter.innerText;
+        const inc=target/80;
+
+        if(current<target){
+            counter.innerText=Math.ceil(current+inc);
+            setTimeout(update,25);
+        }else{
+            counter.innerText=target;
+        }
+    };
+    update();
+});
+
+/* TESTIMONIAL SLIDER */
+
+const reviews=[
+    {text:"Excellent water quality and very fast installation.",name:"– Ananya"},
+    {text:"Best purifier I have used. Highly reliable service.",name:"– Rohan"},
+    {text:"Affordable and professional support team.",name:"– Vivek"}
+];
+
+let index=0;
+const text=document.getElementById("reviewText");
+const name=document.getElementById("reviewName");
+const dots=document.querySelectorAll(".dot");
+
+function showReview(){
+    text.innerText=reviews[index].text;
+    name.innerText=reviews[index].name;
+
+    dots.forEach(d=>d.classList.remove("active"));
+    dots[index].classList.add("active");
+
+    index=(index+1)%reviews.length;
+}
+
+showReview();
+setInterval(showReview,3500);
+</script>
+
+</body>
+</html>
